@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Angélica García — HR & Project Management Professional</title>
+  <meta name="description" content="Angélica García — Trilingual HR and Project Management Professional based in Paris, France. Specializing in International HR, Talent Acquisition, and Global Mobility." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAVIGATION ─────────────────────────────────────────────── -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">AG</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"      data-en="About"           data-es="Acerca de mí">About</a></li>
+        <li><a href="#experience" data-en="Experience"      data-es="Experiencia">Experience</a></li>
+        <li><a href="#education"  data-en="Education"       data-es="Educación">Education</a></li>
+        <li><a href="#skills"     data-en="Skills"          data-es="Habilidades">Skills</a></li>
+        <li><a href="#languages"  data-en="Languages"       data-es="Idiomas">Languages</a></li>
+        <li><a href="#contact"    data-en="Contact"         data-es="Contacto">Contact</a></li>
+      </ul>
+
+      <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-opt active" data-lang="en" aria-label="Switch to English">🇬🇧 EN</button>
+        <button class="lang-opt" data-lang="es" aria-label="Cambiar a Español">🇪🇸 ES</button>
+        <button class="lang-opt" data-lang="fr" aria-label="Passer en Français">🇫🇷 FR</button>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ──────────────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="hero_landmarks.png" alt="World landmarks skyline" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-pretitle" data-en="International HR & Project Management" data-es="RRHH Internacional & Gestión de Proyectos">International HR & Project Management</p>
+      <h1 class="hero-name">Angélica García</h1>
+      <p class="hero-tagline" data-en="Trilingual Professional · Paris, France" data-es="Profesional Trilingüe · París, Francia">Trilingual Professional · Paris, France</p>
+      <p class="hero-sub" data-en="Connecting talent, culture, and ambition across borders." data-es="Conectando talento, cultura y ambición a través de fronteras.">Connecting talent, culture, and ambition across borders.</p>
+
+      <div class="hero-contacts">
+        <a href="mailto:angie_agv08@hotmail.com" class="hero-contact-chip">
+          <i class="fas fa-envelope"></i>
+          <span>angie_agv08@hotmail.com</span>
+        </a>
+        <a href="tel:+33743646597" class="hero-contact-chip">
+          <i class="fas fa-phone"></i>
+          <span>+33 07 43 64 65 97</span>
+        </a>
+        <a href="https://linkedin.com/in/angélicaagv" target="_blank" rel="noopener" class="hero-contact-chip">
+          <i class="fab fa-linkedin"></i>
+          <span>linkedin.com/in/angélicaagv</span>
+        </a>
+        <span class="hero-contact-chip">
+          <i class="fas fa-map-marker-alt"></i>
+          <span data-en="Paris, France" data-es="París, Francia">Paris, France</span>
+        </span>
+      </div>
+
+      <div class="hero-cta">
+        <a href="#about" class="btn-primary" data-en="Learn More" data-es="Saber más">Learn More</a>
+        <a href="CV_Angélica García_EN.pdf" download class="btn-outline" id="hero-cv-download">
+          <i class="fas fa-download"></i>
+          <span data-en="Download CV" data-es="Descargar CV">Download CV</span>
+        </a>
+        <a href="#contact" class="btn-ghost" data-en="Get in Touch" data-es="Contactar">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─────────────────────────────────────────────────── -->
+  <section id="about" class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="Who I Am" data-es="Quién soy">Who I Am</span>
+        <h2 data-en="About Me" data-es="Acerca de mí">About Me</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead"
+             data-en="Multilingual Project Management and HR professional, holder of a trilingual Master's in European and International Business Management, with over 6 years of experience in project management, international mobility, and HR."
+             data-es="Profesional multilingüe en Gestión de Proyectos y Recursos Humanos, con un Máster trilingüe en Gestión Empresarial Europea e Internacional y más de 6 años de experiencia en gestión de proyectos, movilidad internacional y RRHH.">
+            Multilingual Project Management and HR professional, holder of a trilingual Master's in European and International Business Management, with over 6 years of experience in project management, international mobility, and HR.
+          </p>
+          <p data-en="Experienced in working with international clients and suppliers, coordinating teams with diverse profiles, and developing and analysing strategies focused on budget management. Strong decision-making ability in the handling of administrative tasks."
+             data-es="Con amplia experiencia en el trabajo con clientes y proveedores internacionales, la coordinación de equipos con perfiles variados, y el desarrollo y análisis de estrategias orientadas a la gestión presupuestaria. Sólida capacidad de toma de decisiones en la gestión de tareas administrativas.">
+            Experienced in working with international clients and suppliers, coordinating teams with diverse profiles, and developing and analysing strategies focused on budget management. Strong decision-making ability in the handling of administrative tasks.
+          </p>
+          <p data-en="Spanish native speaker, advanced English and French (C1). Available to travel. Proactive attitude."
+             data-es="Español como lengua materna, inglés y francés avanzados (C1). Disponibilidad para viajar. Actitud proactiva.">
+            Spanish native speaker, advanced English and French (C1). Available to travel. Proactive attitude.
+          </p>
+
+          <div class="about-actions">
+            <a href="CV_Angélica García_EN.pdf" download class="btn-cv" id="about-cv-download">
+              <i class="fas fa-file-arrow-down"></i>
+              <span data-en="Download CV" data-es="Descargar CV">Download CV</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number">3+</span>
+            <span class="stat-label" data-en="Languages" data-es="Idiomas">Languages</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">6+</span>
+            <span class="stat-label" data-en="Years Experience" data-es="Años de experiencia">Years Experience</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">3</span>
+            <span class="stat-label" data-en="Countries Studied" data-es="Países de estudio">Countries Studied</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">4</span>
+            <span class="stat-label" data-en="Global Companies" data-es="Empresas globales">Global Companies</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE ────────────────────────────────────────────── -->
+  <section id="experience" class="section section-blue">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="Career Path" data-es="Trayectoria">Career Path</span>
+        <h2 data-en="Professional Experience" data-es="Experiencia Profesional">Professional Experience</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Job 1 -->
+        <div class="timeline-item" data-animate>
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 data-en="International Careers Project Manager" data-es="Project Manager de Carreras Internacionales">International Careers Project Manager</h3>
+                <p class="timeline-company"><i class="fas fa-building"></i> Transdev Group</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-badge current" data-en="Current" data-es="Actual">Current</span>
+                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> Sep 2024 – <span data-en="Present" data-es="Actualidad">Present</span></span>
+                <span class="timeline-loc"><i class="fas fa-map-marker-alt"></i> <span data-en="Paris, France" data-es="París, Francia">Paris, France</span></span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li data-en="Lead and coordinate international career mobility programs across Transdev's global network of subsidiaries." data-es="Lidero y coordino programas de movilidad de carrera internacional en la red global de subsidiarias de Transdev.">Lead and coordinate international career mobility programs across Transdev's global network of subsidiaries.</li>
+              <li data-en="Develop and implement project management frameworks to streamline cross-border talent development initiatives." data-es="Desarrollo e implemento marcos de gestión de proyectos para optimizar iniciativas de desarrollo de talento transfronterizo.">Develop and implement project management frameworks to streamline cross-border talent development initiatives.</li>
+              <li data-en="Collaborate with HR counterparts in multiple countries to align international mobility strategies with business objectives." data-es="Colaboro con equipos de RRHH en múltiples países para alinear estrategias de movilidad internacional con objetivos de negocio.">Collaborate with HR counterparts in multiple countries to align international mobility strategies with business objectives.</li>
+              <li data-en="Manage stakeholder communication and reporting using Power BI, Smartsheet, and Monday.com." data-es="Gestiono la comunicación con partes interesadas y reportes usando Power BI, Smartsheet y Monday.com.">Manage stakeholder communication and reporting using Power BI, Smartsheet, and Monday.com.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">Power BI</span><span class="tag">Smartsheet</span><span class="tag">Monday.com</span><span class="tag" data-en="Global Mobility" data-es="Movilidad Global">Global Mobility</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="timeline-item" data-animate>
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 data-en="Talent Acquisition Coordinator" data-es="Coordinadora de Adquisición de Talento">Talent Acquisition Coordinator</h3>
+                <p class="timeline-company"><i class="fas fa-building"></i> Microsoft</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2023 – 2024</span>
+                <span class="timeline-loc"><i class="fas fa-map-marker-alt"></i> <span data-en="France" data-es="Francia">France</span></span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li data-en="Coordinated end-to-end recruitment processes for technical and business roles across EMEA." data-es="Coordiné procesos de reclutamiento de extremo a extremo para roles técnicos y comerciales en EMEA.">Coordinated end-to-end recruitment processes for technical and business roles across EMEA.</li>
+              <li data-en="Managed candidate pipelines and scheduling using Workday ATS and internal Microsoft tools." data-es="Gestioné pipelines de candidatos y programación usando Workday ATS y herramientas internas de Microsoft.">Managed candidate pipelines and scheduling using Workday ATS and internal Microsoft tools.</li>
+              <li data-en="Supported hiring managers and interview panels to ensure a best-in-class candidate experience." data-es="Apoyé a gerentes de contratación y paneles de entrevistas para garantizar una experiencia de candidato de primer nivel.">Supported hiring managers and interview panels to ensure a best-in-class candidate experience.</li>
+              <li data-en="Contributed to diversity and inclusion recruitment strategies and reporting metrics." data-es="Contribuí a estrategias de reclutamiento de diversidad e inclusión y métricas de informes.">Contributed to diversity and inclusion recruitment strategies and reporting metrics.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">Workday</span><span class="tag">EMEA Recruitment</span><span class="tag">D&I</span><span class="tag">ATS Management</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 3 -->
+        <div class="timeline-item" data-animate>
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 data-en="Project Manager" data-es="Project Manager">Project Manager</h3>
+                <p class="timeline-company"><i class="fas fa-building"></i> Visa Solutions LLC</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2022 – 2023</span>
+                <span class="timeline-loc"><i class="fas fa-map-marker-alt"></i> <span data-en="International" data-es="Internacional">International</span></span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li data-en="Managed complex immigration and visa project portfolios for internationally mobile employees and companies." data-es="Gestioné portfolios de proyectos complejos de inmigración y visas para empleados y empresas con movilidad internacional.">Managed complex immigration and visa project portfolios for internationally mobile employees and companies.</li>
+              <li data-en="Coordinated with legal teams, embassies, and clients to ensure compliant and timely case resolution." data-es="Coordiné con equipos legales, embajadas y clientes para garantizar una resolución de casos oportuna y conforme.">Coordinated with legal teams, embassies, and clients to ensure compliant and timely case resolution.</li>
+              <li data-en="Developed client onboarding workflows and process documentation to improve operational efficiency." data-es="Desarrollé flujos de trabajo de incorporación de clientes y documentación de procesos para mejorar la eficiencia operativa.">Developed client onboarding workflows and process documentation to improve operational efficiency.</li>
+              <li data-en="Used HubSpot CRM for client relationship management and pipeline tracking." data-es="Usé HubSpot CRM para la gestión de relaciones con clientes y el seguimiento de pipelines.">Used HubSpot CRM for client relationship management and pipeline tracking.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">HubSpot</span><span class="tag" data-en="Immigration" data-es="Inmigración">Immigration</span><span class="tag" data-en="Client Relations" data-es="Relaciones con Clientes">Client Relations</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Job 4 -->
+        <div class="timeline-item" data-animate>
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 data-en="Global Mobility Coordinator" data-es="Coordinadora de Movilidad Global">Global Mobility Coordinator</h3>
+                <p class="timeline-company"><i class="fas fa-building"></i> Youth For Understanding (YFU)</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> 2021 – 2022</span>
+                <span class="timeline-loc"><i class="fas fa-map-marker-alt"></i> <span data-en="International" data-es="Internacional">International</span></span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li data-en="Coordinated international youth exchange programs across multiple countries for YFU's global network." data-es="Coordiné programas internacionales de intercambio juvenil en múltiples países para la red global de YFU.">Coordinated international youth exchange programs across multiple countries for YFU's global network.</li>
+              <li data-en="Managed participant onboarding, travel logistics, and cross-cultural training preparation." data-es="Gestioné la incorporación de participantes, la logística de viajes y la preparación de capacitación intercultural.">Managed participant onboarding, travel logistics, and cross-cultural training preparation.</li>
+              <li data-en="Liaised with host families, schools, and international partner organizations to ensure smooth program delivery." data-es="Gestioné las relaciones con familias de acogida, escuelas y organizaciones internacionales para garantizar una entrega fluida del programa.">Liaised with host families, schools, and international partner organizations to ensure smooth program delivery.</li>
+              <li data-en="Supported the development of mobility policies and bilateral partnership agreements." data-es="Apoyé el desarrollo de políticas de movilidad y acuerdos de asociación bilateral.">Supported the development of mobility policies and bilateral partnership agreements.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag" data-en="Exchange Programs" data-es="Programas de Intercambio">Exchange Programs</span><span class="tag" data-en="Cross-Cultural" data-es="Intercultural">Cross-Cultural</span><span class="tag" data-en="Logistics" data-es="Logística">Logistics</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EDUCATION ─────────────────────────────────────────────── -->
+  <section id="education" class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="Academic Background" data-es="Formación Académica">Academic Background</span>
+        <h2 data-en="Education" data-es="Educación">Education</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="edu-grid">
+
+        <div class="edu-card" data-animate>
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-body">
+            <span class="edu-badge trilingual">Trilingual</span>
+            <h3 data-en="Master in European & International Business Management" data-es="Máster en Gestión de Empresas Europeas e Internacionales">Master in European & International Business Management</h3>
+            <p class="edu-schools">
+              <span><i class="fas fa-university"></i> Audencia (Nantes, FR)</span>
+              <span><i class="fas fa-university"></i> Universidad de Deusto (Bilbao, ES)</span>
+              <span><i class="fas fa-university"></i> University of Bradford (Bradford, UK)</span>
+            </p>
+            <p class="edu-detail" data-en="A prestigious trilingual program taught in English, French, and Spanish across three European universities. Specialized in international HR, cross-cultural management, and global business strategy." data-es="Prestigioso programa trilingüe impartido en inglés, francés y español en tres universidades europeas. Especialización en RRHH internacionales, gestión intercultural y estrategia global de negocios.">A prestigious trilingual program taught in English, French, and Spanish across three European universities. Specialized in international HR, cross-cultural management, and global business strategy.</p>
+            <span class="edu-year"><i class="fas fa-calendar"></i> 2020 – 2022</span>
+          </div>
+        </div>
+
+        <div class="edu-card" data-animate>
+          <div class="edu-icon"><i class="fas fa-hotel"></i></div>
+          <div class="edu-body">
+            <h3 data-en="Bachelor's in Hotel & Tourism Management" data-es="Licenciatura en Gestión Hotelera y Turismo">Bachelor's in Hotel & Tourism Management</h3>
+            <p class="edu-detail" data-en="Comprehensive study of hospitality operations, tourism economics, and international customer service — forming a strong foundation for cross-cultural communication and client management." data-es="Estudio integral de operaciones hoteleras, economía del turismo y servicio al cliente internacional — formando una sólida base para la comunicación intercultural y la gestión de clientes.">Comprehensive study of hospitality operations, tourism economics, and international customer service — forming a strong foundation for cross-cultural communication and client management.</p>
+            <span class="edu-year"><i class="fas fa-calendar"></i> 2016 – 2019</span>
+          </div>
+        </div>
+
+        <div class="edu-card" data-animate>
+          <div class="edu-icon"><i class="fas fa-chart-line"></i></div>
+          <div class="edu-body">
+            <h3 data-en="Bachelor of Business Administration (BBA)" data-es="Bachillerato en Administración de Empresas (BBA)">Bachelor of Business Administration (BBA)</h3>
+            <p class="edu-schools">
+              <span><i class="fas fa-university"></i> ICN Business School</span>
+            </p>
+            <p class="edu-detail" data-en="Foundation in business management, organizational behavior, marketing, finance, and entrepreneurship with a European business context." data-es="Formación en gestión empresarial, comportamiento organizacional, marketing, finanzas y emprendimiento en contexto europeo.">Foundation in business management, organizational behavior, marketing, finance, and entrepreneurship with a European business context.</p>
+            <span class="edu-year"><i class="fas fa-calendar"></i> 2017 – 2020</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ────────────────────────────────────────────────── -->
+  <section id="skills" class="section section-blue">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="Expertise" data-es="Especialidad">Expertise</span>
+        <h2 data-en="Technical Skills" data-es="Habilidades Técnicas">Technical Skills</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-category" data-animate>
+          <div class="skill-cat-header">
+            <i class="fas fa-users-gear"></i>
+            <h3 data-en="HR & People Systems" data-es="Sistemas de RRHH y Personas">HR & People Systems</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Workday</span>
+            <span class="skill-pill">SAP HR</span>
+            <span class="skill-pill">Cornerstone</span>
+            <span class="skill-pill">ATS Management</span>
+            <span class="skill-pill" data-en="Talent Acquisition" data-es="Adquisición de Talento">Talent Acquisition</span>
+            <span class="skill-pill" data-en="Global Mobility" data-es="Movilidad Global">Global Mobility</span>
+          </div>
+        </div>
+
+        <div class="skill-category" data-animate>
+          <div class="skill-cat-header">
+            <i class="fas fa-diagram-project"></i>
+            <h3 data-en="Project Management" data-es="Gestión de Proyectos">Project Management</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Smartsheet</span>
+            <span class="skill-pill">Monday.com</span>
+            <span class="skill-pill">Power BI</span>
+            <span class="skill-pill" data-en="Stakeholder Management" data-es="Gestión de Partes Interesadas">Stakeholder Management</span>
+            <span class="skill-pill" data-en="Process Optimization" data-es="Optimización de Procesos">Process Optimization</span>
+          </div>
+        </div>
+
+        <div class="skill-category" data-animate>
+          <div class="skill-cat-header">
+            <i class="fas fa-handshake"></i>
+            <h3 data-en="CRM & Business Tools" data-es="CRM y Herramientas de Negocio">CRM & Business Tools</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">HubSpot</span>
+            <span class="skill-pill">Microsoft 365</span>
+            <span class="skill-pill">SharePoint</span>
+            <span class="skill-pill" data-en="Client Relations" data-es="Relaciones con Clientes">Client Relations</span>
+          </div>
+        </div>
+
+        <div class="skill-category" data-animate>
+          <div class="skill-cat-header">
+            <i class="fas fa-globe"></i>
+            <h3 data-en="International HR & Mobility" data-es="RRHH Internacionales y Movilidad">International HR & Mobility</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill" data-en="Immigration Coordination" data-es="Coordinación de Inmigración">Immigration Coordination</span>
+            <span class="skill-pill" data-en="Cross-Border Recruitment" data-es="Reclutamiento Transfronterizo">Cross-Border Recruitment</span>
+            <span class="skill-pill" data-en="Cultural Integration" data-es="Integración Cultural">Cultural Integration</span>
+            <span class="skill-pill" data-en="International Policy" data-es="Política Internacional">International Policy</span>
+            <span class="skill-pill">D&I Programs</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Certifications -->
+      <div class="certs-section" data-animate>
+        <h3 class="certs-title" data-en="Qualifications & Certifications" data-es="Calificaciones y Certificaciones">Qualifications & Certifications</h3>
+        <div class="certs-list">
+          <div class="cert-item">
+            <i class="fas fa-certificate"></i>
+            <span data-en="Trilingual Master's Degree — Audencia / Deusto / Bradford" data-es="Máster Trilingüe — Audencia / Deusto / Bradford">Trilingual Master's Degree — Audencia / Deusto / Bradford</span>
+          </div>
+          <div class="cert-item">
+            <i class="fas fa-certificate"></i>
+            <span data-en="International Project Management (PMI-aligned training)" data-es="Gestión de Proyectos Internacional (formación alineada con PMI)">International Project Management (PMI-aligned training)</span>
+          </div>
+          <div class="cert-item">
+            <i class="fas fa-certificate"></i>
+            <span data-en="DALF C1 French Language Certification" data-es="Certificación de Idioma Francés DALF C1">DALF C1 French Language Certification</span>
+          </div>
+          <div class="cert-item">
+            <i class="fas fa-certificate"></i>
+            <span data-en="Power BI Data Visualization" data-es="Visualización de Datos Power BI">Power BI Data Visualization</span>
+          </div>
+          <div class="cert-item">
+            <i class="fas fa-certificate"></i>
+            <span data-en="Global Mobility & Immigration Management" data-es="Movilidad Global y Gestión de Inmigración">Global Mobility & Immigration Management</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── LANGUAGES ─────────────────────────────────────────────── -->
+  <section id="languages" class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="Communication" data-es="Comunicación">Communication</span>
+        <h2 data-en="Languages" data-es="Idiomas">Languages</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="lang-grid">
+
+        <div class="lang-card" data-animate>
+          <div class="lang-flag-big">🇲🇽</div>
+          <h3 data-en="Spanish" data-es="Español">Spanish</h3>
+          <p class="lang-level" data-en="Native" data-es="Nativo">Native</p>
+          <div class="lang-bar-wrap">
+            <div class="lang-bar" style="--pct: 100%"></div>
+          </div>
+          <p class="lang-desc" data-en="First language — full professional and personal fluency." data-es="Primer idioma — plena fluidez profesional y personal.">First language — full professional and personal fluency.</p>
+        </div>
+
+        <div class="lang-card" data-animate>
+          <div class="lang-flag-big">🇬🇧</div>
+          <h3 data-en="English" data-es="Inglés">English</h3>
+          <p class="lang-level" data-en="Native / Bilingual" data-es="Nativo / Bilingüe">Native / Bilingual</p>
+          <div class="lang-bar-wrap">
+            <div class="lang-bar" style="--pct: 100%"></div>
+          </div>
+          <p class="lang-desc" data-en="Full professional proficiency — working language for international business." data-es="Plena competencia profesional — idioma de trabajo para negocios internacionales.">Full professional proficiency — working language for international business.</p>
+        </div>
+
+        <div class="lang-card" data-animate>
+          <div class="lang-flag-big">🇫🇷</div>
+          <h3 data-en="French" data-es="Francés">French</h3>
+          <p class="lang-level">C1 — DALF</p>
+          <div class="lang-bar-wrap">
+            <div class="lang-bar" style="--pct: 88%"></div>
+          </div>
+          <p class="lang-desc" data-en="Advanced proficiency — daily working language in Paris." data-es="Competencia avanzada — idioma de trabajo diario en París.">Advanced proficiency — daily working language in Paris.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ───────────────────────────────────────────────── -->
+  <section id="contact" class="section section-contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag light" data-en="Let's Connect" data-es="¡Conectemos!">Let's Connect</span>
+        <h2 class="light" data-en="Get In Touch" data-es="Contáctame">Get In Touch</h2>
+        <div class="section-divider light"></div>
+        <p class="contact-intro" data-en="Ready to build something great together? Whether it's a career opportunity, a collaboration, or just a conversation — I'd love to hear from you." data-es="¿List@ para construir algo grande juntos? Ya sea una oportunidad de carrera, una colaboración o simplemente una conversación — me encantaría escucharte.">
+          Ready to build something great together? Whether it's a career opportunity, a collaboration, or just a conversation — I'd love to hear from you.
+        </p>
+      </div>
+
+      <div class="contact-cards">
+        <a href="mailto:angie_agv08@hotmail.com" class="contact-card" id="contact-email">
+          <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+          <h4 data-en="Email" data-es="Correo">Email</h4>
+          <p>angie_agv08@hotmail.com</p>
+        </a>
+        <a href="tel:+33743646597" class="contact-card" id="contact-phone">
+          <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+          <h4 data-en="Phone" data-es="Teléfono">Phone</h4>
+          <p>+33 07 43 64 65 97</p>
+        </a>
+        <a href="https://linkedin.com/in/angélicaagv" target="_blank" rel="noopener" class="contact-card" id="contact-linkedin">
+          <div class="contact-card-icon"><i class="fab fa-linkedin"></i></div>
+          <h4>LinkedIn</h4>
+          <p>angélicaagv</p>
+        </a>
+        <div class="contact-card" id="contact-location">
+          <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <h4 data-en="Location" data-es="Ubicación">Location</h4>
+          <p data-en="Paris, France 🇫🇷" data-es="París, Francia 🇫🇷">Paris, France 🇫🇷</p>
+        </div>
+      </div>
+
+      <div class="contact-cta">
+        <a href="https://linkedin.com/in/angélicaagv" target="_blank" rel="noopener" class="btn-primary large" id="linkedin-cta">
+          <i class="fab fa-linkedin"></i>
+          <span data-en="Connect on LinkedIn" data-es="Conectar en LinkedIn">Connect on LinkedIn</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────────── -->
+  <footer>
+    <div class="container footer-inner">
+      <p class="footer-name">Angélica García</p>
+      <p class="footer-copy" data-en="© 2025 · All rights reserved · Paris, France" data-es="© 2025 · Todos los derechos reservados · París, Francia">© 2025 · All rights reserved · Paris, France</p>
+      <div class="footer-socials">
+        <a href="mailto:angie_agv08@hotmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+33743646597" aria-label="Phone"><i class="fas fa-phone"></i></a>
+        <a href="https://linkedin.com/in/angélicaagv" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
